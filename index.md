@@ -25,17 +25,15 @@ title: testing
   <tbody>
       {% for ind in site.data.works %}
         <tr>
-          {% for i2 in site.data.ind.exp %}
-            <td> {{ i2.GPU }}</td>
-            <td> {{ i2.driver }} </td>
-            <td> {{ i2.threads }} </td>
-            <td> {{ i2.warps }}</td>
-            <td> {{ i2.cores }}</td>
-            <td> {{ i2.mtx_size }}</td>
-            <td> {{ i2.perf }}</td>
-            <td> {{ i2.TS }} </td>
-            <td> {{ ind }} </td>
-          {% endfor %}
+          <td> {{ site.data.ind.exp.GPU }}</td>
+          <td> {{ site.data.ind.exp.driver }} </td>
+          <td> {{ site.data.ind.exp.threads }} </td>
+          <td> {{ site.data.ind.exp.warps }}</td>
+          <td> {{ site.data.ind.exp.cores }}</td>
+          <td> {{ site.data.ind.exp.mtx_size }}</td>
+          <td> {{ site.data.ind.exp.perf }}</td>
+          <td> {{ site.data.ind.exp.TS }} </td>
+          <td> {{ ind }} </td>
         </tr>
       {% endfor %}
   </tbody>
