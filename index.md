@@ -28,7 +28,7 @@ title: testing
   </tbody>
 </table>
 <ul>
-{% for ind in site.data.works}
+{% for ind in site.data.works %}
   <li>
     <p>{{ ind }}</p>
   </li>
