@@ -35,9 +35,7 @@ title: testing
 {% endfor %}
 </ul>
 {{ site.data.works | slice: 0, 2 }}
-{% for ind in site.data.vortex_1.sgemm %}
-  {{ ind.loads }}
-  {{ ind.stores }}
-  {{ ind.cycles }}
-{% endfor %}
+  {{ site.data.vortex_1.sgemm.loads }}
+  {{ site.data.vortex_1.sgemm.stores }}
+  {{ site.data.vortex_1.sgemm.cycles }}
 </div>
