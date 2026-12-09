@@ -34,6 +34,7 @@ title: testing
             <td> {{ i2.mtx_size }}</td>
             <td> {{ i2.perf }}</td>
             <td> {{ i2.TS }} </td>
+            <td> {{ ind }} </td>
           {{% endfor %}}
         </tr>
       {{% endfor %}}
