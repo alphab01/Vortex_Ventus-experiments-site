@@ -1,0 +1,14 @@
+{
+  "GPU": "Vortex",
+  "driver": "simx",
+  "threads": "4",
+  "warps": "4",
+  "cores": "1",
+  "mtx_size": "128x128",
+  "perf": "1",
+  "TS": "4",
+  "files": [
+    "sgemm",
+    "sgemmx"
+  ]
+}
