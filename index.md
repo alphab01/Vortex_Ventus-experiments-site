@@ -25,7 +25,7 @@ title: testing
   <tbody>
       {% for ind in site.data.works %}
         <tr>
-          <td> {{ site.data.ind.exp.GPU }}</td>
+          <td> {{ site.data[ind].exp.GPU }}</td>
           <td> {{ site.data.ind.exp.driver }} </td>
           <td> {{ site.data.ind.exp.threads }} </td>
           <td> {{ site.data.ind.exp.warps }}</td>
