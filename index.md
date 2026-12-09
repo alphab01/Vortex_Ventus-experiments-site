@@ -23,19 +23,13 @@ title: testing
     </tr>
   </thead>
   <tbody>
-    <tr>
-    </tr>
+      {{% for ind in site.data.works %}}
+        <tr>
+          {{% for i2 in site.data.ind.exp %}}
+            <td> i2.
+          {{% endfor %}}
+        </tr>
+      {{% endfor %}}
   </tbody>
 </table>
-<ul>
-{% for ind in site.data.works %}
-  <li>
-    <p>{{ ind }}</p>
-  </li>
-{% endfor %}
-</ul>
-{{ site.data.works | slice: 0, 2 }}
-  {{ site.data.vortex_1.sgemm.loads }}
-  {{ site.data.vortex_1.sgemm.stores }}
-  {{ site.data.vortex_1.sgemm.cycles }}
 </div>
