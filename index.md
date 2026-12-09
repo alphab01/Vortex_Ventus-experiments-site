@@ -32,5 +32,6 @@ title: testing
   <li>
     <p>{{ ind }}</p>
   </li>
+{% endfor %}
 </ul>
 </div>
