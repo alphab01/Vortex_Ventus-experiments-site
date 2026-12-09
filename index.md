@@ -38,4 +38,5 @@ title: testing
       {% endfor %}
   </tbody>
 </table>
+<a href="./test.md">go</a>
 </div>
