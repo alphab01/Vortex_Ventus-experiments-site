@@ -26,14 +26,14 @@ title: testing
       {{% for ind in site.data.works %}}
         <tr>
           {{% for i2 in site.data.ind.exp %}}
-            <td> i2.GPU </td>
-            <td> i2.driver </td>
-            <td> i2.threads </td>
-            <td> i2.warps </td>
-            <td> i2.cores </td>
-            <td> i2.mtx_size </td>
-            <td> i2.perf </td>
-            <td> i2.TS </td>
+            <td> {{ i2.GPU }}</td>
+            <td> {{ i2.driver }} </td>
+            <td> {{ i2.threads }} </td>
+            <td> {{ i2.warps }}</td>
+            <td> {{ i2.cores }}</td>
+            <td> {{ i2.mtx_size }}</td>
+            <td> {{ i2.perf }}</td>
+            <td> {{ i2.TS }} </td>
           {{% endfor %}}
         </tr>
       {{% endfor %}}
