@@ -34,5 +34,5 @@ title: testing
   </li>
 {% endfor %}
 </ul>
-{{ "Liquid" | slice: 2, 5 }}
+{{ site.data.works | slice: 0, 1 }}
 </div>
