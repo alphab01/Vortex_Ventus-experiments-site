@@ -23,9 +23,9 @@ title: testing
     </tr>
   </thead>
   <tbody>
-      {{% for ind in site.data.works %}}
+      {% for ind in site.data.works %}
         <tr>
-          {{% for i2 in site.data.ind.exp %}}
+          {% for i2 in site.data.ind.exp %}
             <td> {{ i2.GPU }}</td>
             <td> {{ i2.driver }} </td>
             <td> {{ i2.threads }} </td>
@@ -35,9 +35,9 @@ title: testing
             <td> {{ i2.perf }}</td>
             <td> {{ i2.TS }} </td>
             <td> {{ ind }} </td>
-          {{% endfor %}}
+          {% endfor %}
         </tr>
-      {{% endfor %}}
+      {% endfor %}
   </tbody>
 </table>
 </div>
