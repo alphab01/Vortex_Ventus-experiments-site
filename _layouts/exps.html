@@ -9,6 +9,12 @@
   {{ content }}
 </body>
 <script type="module">
+  let splt = window.location.pathname.split("/", 3);
+  let div = document.querySelector('div.a');
+  let p = document.createElement('h1');
+  p.textContent = div[0];
+  div.append(p);
+  /*
   const ur = new URL(window.location.href);
   let hed = document.querySelector('div.a');
   let p2 = document.createElement('h1');
@@ -64,5 +70,5 @@
   let aa = document.createElement('a');
   aa.textContent = "back";
   aa.href = "index.html";
-  l.append(aa);
+  l.append(aa);*/
 </script>
