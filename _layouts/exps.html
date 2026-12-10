@@ -14,7 +14,7 @@
   <div class="container">{% for i in site.data[page].exp %}{% if i[0] != "files" %}<div><h3>{{i[0]}}</h3><p>{{i[1]}}</p></div>{% endif %}{% endfor %}</div>
   <hr>
   <h1>Results:</h1>
-  <div class="container">
+  <table>
     {% assign s = "" %}
     {% for i in site.data[page].exp.files[0] %}
       {% for j in site.data[page][i] %}
@@ -23,8 +23,8 @@
     {% endfor %}
     {% assign cols = s | split: " " %}
     {% for i in cols %}
-      <h3>{{ i }}</h3>
+      <th>{{ i }}</th>
     {% endfor %}
-  </div>
+  </table>
   {{ content }}
 </body>
