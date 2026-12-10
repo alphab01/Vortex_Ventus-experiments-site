@@ -12,11 +12,11 @@
   const ur = new URL(window.location.href);
   let hed = document.querySelector('div.a');
   let p2 = document.createElement('h1');
-  p2.textContent = ur.searchParams.get('p');
+  p2.textContent = "vortex_1";
   hed.append(p2);
-  let resp = await fetch("./data/" + ur.searchParams.get('p') + "/exp.json");
+  let resp = await fetch("./_data/" + "vortex_1" + "/exp.json");
   let res = await resp.json();
-  let resp3 = await fetch("./data/" + ur.searchParams.get('p') + "/exp.json")
+  let resp3 = await fetch("./_data/" + "vortex_1" + "/exp.json")
   let res3 = await resp3.json();
   for (const [i, it] of Object.entries(res3)) {
     if (i == "files") {
@@ -41,7 +41,7 @@
   }
   const a = [];
   for (const f of res.files) {
-    let respv = await fetch('./data/' + ur.searchParams.get('p') + "/" + f + ".json");
+    let respv = await fetch('./_data/' + "vortex_1" + "/" + "sgemm" + ".json");
     a.push(await respv.json());
   }
   const metrx = new Set();
