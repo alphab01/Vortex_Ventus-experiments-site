@@ -7,7 +7,11 @@
 </head>
 <body>
   {% assign test = page.name | split: "." %}
-  <h1>{{ test.first }}</h1>
+  {% assign page = test.first %}
+  <h1>{{ page }}</h1>
   <h1>Results:</h1>
+  <hr>
+  <div class="container">{% for i in site.data[page].exp %}</div>
+  <hr>
   {{ content }}
 </body>
