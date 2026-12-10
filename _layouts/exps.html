@@ -4,6 +4,7 @@
     .aaa {display: grid; grid-template-columns: repeat(3, 150px); grid-template-rows: repeat(3, 1fr);}
     .container > div {border: 1px solid black; padding: 15px;}
     th {border: 1px solid black;}
+    .bbb {border: 1px solid black;}
   </style>
 </head>
 <body>
@@ -29,7 +30,7 @@
     {% for i in site.data[page].exp.files %}
       <tr>
       {% for j in site.data[page][i] %}
-        <td>{{ j[1] }}</td>
+        <td class="bbb">{{ j[1] }}</td>
       {% endfor %}
       </tr>
     {% endfor %}
