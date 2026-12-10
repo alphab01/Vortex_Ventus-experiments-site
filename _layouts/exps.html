@@ -3,9 +3,7 @@
   <style>.container {display: grid; grid-template-columns: repeat(3, 150px); grid-template-rows: repeat(3, 1fr);}
     h3 { border: 1px solid black}
     .aaa {display: grid; grid-template-columns: repeat(3, 150px); grid-template-rows: repeat(3, 1fr);}
-    .container > div {
-      border: 1px solid black;
-    }
+    .container > div {border: 1px solid black;}
   </style>
 </head>
 <body>
@@ -14,7 +12,7 @@
   <h1>{{ page }}</h1>
   <h1>Results:</h1>
   <hr>
-  <div class="container">{% for i in site.data[page].exp %}<div><h3>{{i[0]}}</h3><p>{{i[1]}}</p></div>{% endfor %}</div>
+  <div class="container">{% for i in site.data[page].exp %}{% if i[0] != "files" %}<div><h3>{{i[0]}}</h3><p>{{i[1]}}</p></div>{% endif %}{% endfor %}</div>
   <hr>
   {{ content }}
 </body>
