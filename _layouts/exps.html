@@ -15,10 +15,15 @@
   <hr>
   <h1>Results:</h1>
   <div class="container">
-    {% for i in site.data[page].exp %}
-      {% if i[0] == "files" %}
-        
-      {% endif %}
+    {% assign s = "" %}
+    {% for i in site.data[page].exp.files[0] %}
+      {% for j in site.data[page][i] %}
+        {% assign s = s | append: j[0] | append: " " %}
+      {% endfor %}
+    {% endfor %}
+    {% assign cols = s | split: " " %}
+    {% for i in cols %}
+      <h1>{{ i }}</h1>
     {% endfor %}
   </div>
   {{ content }}
