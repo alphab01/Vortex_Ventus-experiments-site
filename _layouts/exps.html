@@ -11,7 +11,7 @@
   <h1>{{ page }}</h1>
   <h1>Results:</h1>
   <hr>
-  <div class="container">{% for i in site.data[page].exp %}<div><h4>{{i[0]}}<h3>{{i[1]}}</h3></h4></div>{% endfor %}</div>
+  <div class="container">{% for i in site.data[page].exp %}<div><h3>{{i[0]}}</h3><p>{{i[1]}}</p></div>{% endfor %}</div>
   <hr>
   {{ content }}
 </body>
