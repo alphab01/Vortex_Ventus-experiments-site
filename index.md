@@ -4,7 +4,7 @@ title: testing
 ---
 
 <div>
-<h1>SparceLinearAlgebra - Vortex</h1>
+<h1>SparseLinearAlgebra - Vortex</h1>
 <p>description</p>
 <hr>
 <p>our experiments:</p>
