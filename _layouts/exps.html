@@ -7,7 +7,7 @@
 </head>
 <body>
   {% assing test = page.name | split: "." %}
-  <h1>{{ test[0] }}</h1>
+  <h1>{{ test.first }}</h1>
   {{ content }}
 </body>
 <script type="module">
