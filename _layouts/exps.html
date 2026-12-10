@@ -12,7 +12,8 @@
   let splt = window.location.pathname.split("/", 3);
   let div = document.querySelector('div.aa');
   let p = document.createElement('h1');
-  p.textContent = splt[2];
+  let name = splt[2].split(".", 2);
+  p.textContent = name[0];
   div.append(p);
   /*
   const ur = new URL(window.location.href);
