@@ -9,9 +9,17 @@
   {% assign test = page.name | split: "." %}
   {% assign page = test.first %}
   <h1>{{ page }}</h1>
-  <h1>Results:</h1>
   <hr>
+  <h1>GPU info:</h1>
   <div class="container">{% for i in site.data[page].exp %}{% if i[0] != "files" %}<div><h3>{{i[0]}}</h3><p>{{i[1]}}</p></div>{% endif %}{% endfor %}</div>
   <hr>
+  <h1>Results:</h1>
+  <div class="container">
+    {% for i in site.data[page].exp %}
+      {% if i[0] == "files" %}
+        
+      {% endif %}
+    {% endfor %}
+  </div>
   {{ content }}
 </body>
