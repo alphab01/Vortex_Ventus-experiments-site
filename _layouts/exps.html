@@ -26,13 +26,13 @@
     {% endfor %}
     {% assign cols = s | split: " " %}
     {% for i in cols %}
-      <th>{{ i }}</th>
+      <th><h3>{{ i }}</h3></th>
     {% endfor %}
     {% for i in site.data[page].exp.files %}
     <tr>
-      <td class="bbb">{{ i }}</td>
+      <td class="bbb"><h4>{{ i }}</h4></td>
       {% for j in site.data[page][i] %}
-        <td class="bbb">{{ j[1] }}</td>
+        <td class="bbb"><h4>{{ j[1] }}</h4></td>
       {% endfor %}
       </tr>
     {% endfor %}
