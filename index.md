@@ -33,10 +33,9 @@ title: testing
           <td> {{ site.data[ind].exp.mtx_size }}</td>
           <td> {{ site.data[ind].exp.perf }}</td>
           <td> {{ site.data[ind].exp.TS }} </td>
-          <td> {{ ind }} </td>
+          <td> <a href="./test.md">link</a></td>
         </tr>
       {% endfor %}
   </tbody>
 </table>
-<a href="./test.html">go</a>
 </div>
