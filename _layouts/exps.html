@@ -6,7 +6,7 @@
   </style>
 </head>
 <body>
-  {% assing test = page.name | split: "." %}
+  {% assign test = page.name | split: "." %}
   <h1>{{ test.first }}</h1>
   {{ content }}
 </body>
