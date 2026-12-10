@@ -15,15 +15,13 @@
   let name = splt[2].split(".", 2);
   p.textContent = name[0];
   div.append(p);
-  /*
-  const ur = new URL(window.location.href);
   let hed = document.querySelector('div.a');
   let p2 = document.createElement('h1');
   p2.textContent = "vortex_1";
   hed.append(p2);
-  let resp = await fetch("./_data/" + "vortex_1" + "/exp.json");
+  let resp = await fetch("./_site/_data/" + name[0] + "/exp.json");
   let res = await resp.json();
-  let resp3 = await fetch("./_data/" + "vortex_1" + "/exp.json")
+  let resp3 = await fetch("./_site/_data/" + name[0] + "/exp.json")
   let res3 = await resp3.json();
   for (const [i, it] of Object.entries(res3)) {
     if (i == "files") {
@@ -37,6 +35,7 @@
     p3.append(p4);
     cont.append(p3);
   }
+  /*
   let aaa = document.querySelector('div.aaa');
   let paaa = document.createElement('h3');
   paaa.textContent = 'metic';
